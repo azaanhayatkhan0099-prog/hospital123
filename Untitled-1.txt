@@ -1,0 +1,14 @@
+hospital/
+├── index.html
+├── package.json
+├── vite.config.js
+└── src/
+    ├── App.jsx          # Router + Header + Notifications
+    ├── main.jsx         # Entry point
+    ├── index.css        # Full styling (healthcare theme)
+    └── pages/
+        ├── Home.jsx
+        ├── Booking.jsx
+        ├── QueueStatus.jsx
+        ├── Registration.jsx
+        └── Payment.jsx
